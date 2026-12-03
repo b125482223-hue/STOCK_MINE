@@ -1,18 +1,18 @@
 {
-  "asOf": "2026/12/02 盤後",
-  "generatedAt": "2026-12-03T11:45:41+08:00",
+  "asOf": "2026/12/03 盤後",
+  "generatedAt": "2026-12-03T16:20:15+08:00",
   "source": "generated",
   "marketIndex": {
     "name": "發行量加權股價指數",
-    "date": "2026/12/02",
-    "close": 41252.01,
-    "change": -288.03,
-    "changePercent": -0.69,
-    "direction": "down"
+    "date": "2026/12/03",
+    "close": 42043.09,
+    "change": 791.08,
+    "changePercent": 1.92,
+    "direction": "up"
   },
   "summary": {
-    "institutionalNet": -160474596,
-    "futuresNetOpenInterest": -7767,
+    "institutionalNet": 838578043,
+    "futuresNetOpenInterest": -5132,
     "marginBalance": 4341.8,
     "marginChange": 1.27,
     "shortChange": 8290
@@ -20,20 +20,36 @@
   "institutional": [
     {
       "market": "大盤",
-      "foreign": -199158175,
-      "investmentTrust": 159266246,
-      "dealer": -230347936,
-      "total": -270239865
+      "foreign": 700165036,
+      "investmentTrust": 131574880,
+      "dealer": -39864023,
+      "total": 791875893
     },
     {
       "market": "櫃買",
-      "foreign": 96635596,
-      "investmentTrust": 9698045,
-      "dealer": 3431628,
-      "total": 109765269
+      "foreign": 55022105,
+      "investmentTrust": 4294092,
+      "dealer": -12614047,
+      "total": 46702150
     }
   ],
   "institutionalHistory": [
+    {
+      "date": "2026/12/03",
+      "foreignNonDealer": 363.21,
+      "foreignDealer": 0,
+      "foreignTotal": 363.21,
+      "twseForeignTotal": 363.21,
+      "investmentTrust": 90.96,
+      "dealerProprietary": 42.22,
+      "dealerHedge": 30.08,
+      "dealerTotal": 72.3,
+      "total": 526.47,
+      "futuresForeignNet": -106688,
+      "futuresInvestmentTrustNet": 105536,
+      "futuresDealerNet": -3980,
+      "futuresTotalNet": -5132
+    },
     {
       "date": "2026/12/02",
       "foreignNonDealer": -2.67,
@@ -337,22 +353,6 @@
       "futuresInvestmentTrustNet": 90283,
       "futuresDealerNet": 2330,
       "futuresTotalNet": -3038
-    },
-    {
-      "date": "2026/11/04",
-      "foreignNonDealer": -1499,
-      "foreignDealer": 0,
-      "foreignTotal": -1499,
-      "twseForeignTotal": -1499,
-      "investmentTrust": 272.58,
-      "dealerProprietary": -7.53,
-      "dealerHedge": -367.66,
-      "dealerTotal": -375.19,
-      "total": -1601.6,
-      "futuresForeignNet": -93647,
-      "futuresInvestmentTrustNet": 89500,
-      "futuresDealerNet": 2961,
-      "futuresTotalNet": -1186
     }
   ],
   "futuresOpenInterest": [
@@ -360,19 +360,19 @@
       "participant": "外資",
       "long": null,
       "short": null,
-      "net": -108075
+      "net": -106688
     },
     {
       "participant": "投信",
       "long": null,
       "short": null,
-      "net": 104449
+      "net": 105536
     },
     {
       "participant": "自營商",
       "long": null,
       "short": null,
-      "net": -4141
+      "net": -3980
     }
   ],
   "credit": [
@@ -554,39 +554,36 @@
     }
   ],
   "updateStatus": {
-    "stage": "waiting",
-    "label": "等待官方資料"
+    "stage": "partial",
+    "label": "法人與期貨已更新，信用待晚間"
   },
   "sectionUpdates": {
     "index": {
-      "dataDate": "2026/12/02",
-      "updatedAt": "2026-12-02T20:45:57+08:00",
-      "lastCheckedAt": "2026-12-03T11:45:41+08:00",
-      "status": "stale"
+      "dataDate": "2026/12/03",
+      "updatedAt": "2026-12-03T16:20:15+08:00",
+      "lastCheckedAt": "2026-12-03T16:20:15+08:00",
+      "status": "current"
     },
     "institutional": {
-      "dataDate": "2026/12/02",
-      "updatedAt": "2026-12-02T20:45:57+08:00",
-      "lastCheckedAt": "2026-12-03T11:45:41+08:00",
-      "status": "stale"
+      "dataDate": "2026/12/03",
+      "updatedAt": "2026-12-03T16:20:15+08:00",
+      "lastCheckedAt": "2026-12-03T16:20:15+08:00",
+      "status": "current"
     },
     "futures": {
-      "dataDate": "2026/12/02",
-      "updatedAt": "2026-12-02T20:45:57+08:00",
-      "lastCheckedAt": "2026-12-03T11:45:41+08:00",
-      "status": "stale"
+      "dataDate": "2026/12/03",
+      "updatedAt": "2026-12-03T16:20:15+08:00",
+      "lastCheckedAt": "2026-12-03T16:20:15+08:00",
+      "status": "current"
     },
     "credit": {
       "dataDate": "2026/12/02",
       "updatedAt": "2026-12-02T20:45:57+08:00",
-      "lastCheckedAt": "2026-12-03T11:45:41+08:00",
+      "lastCheckedAt": "2026-12-03T16:20:15+08:00",
       "status": "stale"
     }
   },
   "sourceIssues": [
-    "加權指數 2026/12/03 資料尚未發布，指數資料維持前次版本。",
-    "三大法人 2026/12/03 資料尚未完整發布，法人資料維持前次版本。",
-    "外資未平倉 2026/12/03 資料尚未發布，期貨資料維持前次版本。",
     "融資融券 2026/12/03 資料尚未發布，信用交易維持前次版本。"
   ]
 }
