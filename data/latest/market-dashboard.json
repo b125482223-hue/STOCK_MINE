@@ -1,6 +1,6 @@
 {
   "asOf": "2026/12/08 盤後",
-  "generatedAt": "2026-12-11T03:37:33+08:00",
+  "generatedAt": "2026-12-11T07:35:26+08:00",
   "source": "generated",
   "marketIndex": {
     "name": "發行量加權股價指數",
@@ -561,25 +561,25 @@
     "index": {
       "dataDate": "2026/12/08",
       "updatedAt": "2026-12-08T23:27:33+08:00",
-      "lastCheckedAt": "2026-12-11T03:37:33+08:00",
+      "lastCheckedAt": "2026-12-11T07:35:26+08:00",
       "status": "stale"
     },
     "institutional": {
       "dataDate": "2026/12/08",
       "updatedAt": "2026-12-08T23:27:33+08:00",
-      "lastCheckedAt": "2026-12-11T03:37:33+08:00",
+      "lastCheckedAt": "2026-12-11T07:35:26+08:00",
       "status": "stale"
     },
     "futures": {
       "dataDate": "2026/12/08",
       "updatedAt": "2026-12-08T23:27:33+08:00",
-      "lastCheckedAt": "2026-12-11T03:37:33+08:00",
+      "lastCheckedAt": "2026-12-11T07:35:26+08:00",
       "status": "stale"
     },
     "credit": {
       "dataDate": "2026/12/08",
       "updatedAt": "2026-12-08T23:27:33+08:00",
-      "lastCheckedAt": "2026-12-11T03:37:33+08:00",
+      "lastCheckedAt": "2026-12-11T07:35:26+08:00",
       "status": "stale"
     }
   },
