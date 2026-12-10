@@ -1,7 +1,32 @@
 {
   "version": "1.0.0",
-  "updatedAt": "2026-12-10T13:49:51+08:00",
+  "updatedAt": "2026-12-10T13:59:53+08:00",
   "entries": [
+    {
+      "runAt": "2026-12-10T13:59:53+08:00",
+      "marketDate": "2026-12-10",
+      "trigger": "schedule",
+      "schedule": "5 12 * * 1-5",
+      "result": {
+        "institutionalUpdated": false,
+        "indexUpdated": false,
+        "futuresUpdated": false,
+        "creditUpdated": false
+      },
+      "calls": [
+        {
+          "source": "TWSE credit trading watchdog",
+          "requestedDate": "2026/12/10",
+          "calledAt": "2026-12-10T13:59:53+08:00",
+          "url": "https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?date=20261210&response=json",
+          "httpStatus": 200,
+          "ok": true,
+          "dataAvailable": false,
+          "rowCount": 0,
+          "message": null
+        }
+      ]
+    },
     {
       "runAt": "2026-12-10T13:49:51+08:00",
       "marketDate": "2026-12-10",
@@ -4140,31 +4165,6 @@
           "source": "TWSE credit trading watchdog",
           "requestedDate": "2026/12/02",
           "calledAt": "2026-12-02T19:55:41+08:00",
-          "url": "https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?date=20261202&response=json",
-          "httpStatus": 200,
-          "ok": true,
-          "dataAvailable": false,
-          "rowCount": 0,
-          "message": null
-        }
-      ]
-    },
-    {
-      "runAt": "2026-12-02T19:45:38+08:00",
-      "marketDate": "2026-12-02",
-      "trigger": "schedule",
-      "schedule": "5 12 * * 1-5",
-      "result": {
-        "institutionalUpdated": false,
-        "indexUpdated": false,
-        "futuresUpdated": false,
-        "creditUpdated": false
-      },
-      "calls": [
-        {
-          "source": "TWSE credit trading watchdog",
-          "requestedDate": "2026/12/02",
-          "calledAt": "2026-12-02T19:45:38+08:00",
           "url": "https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?date=20261202&response=json",
           "httpStatus": 200,
           "ok": true,
