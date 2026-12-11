@@ -1,7 +1,32 @@
 {
   "version": "1.0.0",
-  "updatedAt": "2026-12-11T14:02:51+08:00",
+  "updatedAt": "2026-12-11T14:12:55+08:00",
   "entries": [
+    {
+      "runAt": "2026-12-11T14:12:55+08:00",
+      "marketDate": "2026-12-11",
+      "trigger": "schedule",
+      "schedule": "5 12 * * 1-5",
+      "result": {
+        "institutionalUpdated": false,
+        "indexUpdated": false,
+        "futuresUpdated": false,
+        "creditUpdated": false
+      },
+      "calls": [
+        {
+          "source": "TWSE credit trading watchdog",
+          "requestedDate": "2026/12/11",
+          "calledAt": "2026-12-11T14:12:55+08:00",
+          "url": "https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?date=20261211&response=json",
+          "httpStatus": 200,
+          "ok": true,
+          "dataAvailable": false,
+          "rowCount": 0,
+          "message": null
+        }
+      ]
+    },
     {
       "runAt": "2026-12-11T14:02:51+08:00",
       "marketDate": "2026-12-11",
@@ -4057,31 +4082,6 @@
           "ok": true,
           "dataAvailable": true,
           "rowCount": 1315,
-          "message": null
-        }
-      ]
-    },
-    {
-      "runAt": "2026-12-03T22:45:03+08:00",
-      "marketDate": "2026-12-03",
-      "trigger": "schedule",
-      "schedule": "5 12 * * 1-5",
-      "result": {
-        "institutionalUpdated": false,
-        "indexUpdated": false,
-        "futuresUpdated": false,
-        "creditUpdated": false
-      },
-      "calls": [
-        {
-          "source": "TWSE credit trading watchdog",
-          "requestedDate": "2026/12/03",
-          "calledAt": "2026-12-03T22:45:03+08:00",
-          "url": "https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?date=20261203&response=json",
-          "httpStatus": 200,
-          "ok": true,
-          "dataAvailable": true,
-          "rowCount": 3,
           "message": null
         }
       ]
