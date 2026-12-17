@@ -1,6 +1,6 @@
 {
   "asOf": "2026/12/17 盤後",
-  "generatedAt": "2026-12-17T18:56:11+08:00",
+  "generatedAt": "2026-12-17T21:49:51+08:00",
   "source": "generated",
   "marketIndex": {
     "name": "發行量加權股價指數",
@@ -11,19 +11,19 @@
     "direction": "up"
   },
   "summary": {
-    "institutionalNet": 123950092,
+    "institutionalNet": 127398848,
     "futuresNetOpenInterest": -3314,
-    "marginBalance": 4196.47,
-    "marginChange": 16.01,
-    "shortChange": -35941
+    "marginBalance": 4245.27,
+    "marginChange": 48.79,
+    "shortChange": 17136
   },
   "institutional": [
     {
       "market": "大盤",
       "foreign": 113354220,
-      "investmentTrust": 4689345,
+      "investmentTrust": 8138101,
       "dealer": 5723269,
-      "total": 123766834
+      "total": 127215590
     },
     {
       "market": "櫃買",
@@ -40,11 +40,11 @@
       "foreignDealer": 0,
       "foreignTotal": -96.22,
       "twseForeignTotal": -96.22,
-      "investmentTrust": 168.78,
+      "investmentTrust": 195.12,
       "dealerProprietary": 37.35,
       "dealerHedge": 19.59,
       "dealerTotal": 56.94,
-      "total": 129.5,
+      "total": 155.84,
       "futuresForeignNet": -101935,
       "futuresInvestmentTrustNet": 99776,
       "futuresDealerNet": -1155,
@@ -378,20 +378,28 @@
   "credit": [
     {
       "market": "大盤",
-      "marginBalance": 8496831,
-      "marginChange": 34643,
-      "shortBalance": 169445,
-      "shortChange": -34175
+      "marginBalance": 8531870,
+      "marginChange": 35040,
+      "shortBalance": 186581,
+      "shortChange": 17136
     },
     {
       "market": "櫃買",
-      "marginBalance": 1880820,
-      "marginChange": -7031,
-      "shortBalance": 23366,
-      "shortChange": -1766
+      "marginBalance": 0,
+      "marginChange": 0,
+      "shortBalance": 0,
+      "shortChange": 0
     }
   ],
   "creditHistory": [
+    {
+      "date": "12/17",
+      "marginBalance": 4245.27,
+      "marginChange": 48.79,
+      "marginMaintenanceRatio": null,
+      "shortBalance": 186581,
+      "shortChange": 17136
+    },
     {
       "date": "12/16",
       "marginBalance": 4196.47,
@@ -543,49 +551,42 @@
       "marginMaintenanceRatio": null,
       "shortBalance": 208773,
       "shortChange": -1749
-    },
-    {
-      "date": "11/12",
-      "marginBalance": 5334.75,
-      "marginChange": -76.83,
-      "marginMaintenanceRatio": null,
-      "shortBalance": 210522,
-      "shortChange": 1503
     }
   ],
   "updateStatus": {
-    "stage": "partial",
-    "label": "法人與期貨已更新，信用待晚間"
+    "stage": "complete",
+    "label": "當日資料已補齊"
   },
   "sectionUpdates": {
     "index": {
       "dataDate": "2026/12/17",
-      "updatedAt": "2026-12-17T18:56:11+08:00",
-      "lastCheckedAt": "2026-12-17T18:56:11+08:00",
+      "updatedAt": "2026-12-17T21:49:51+08:00",
+      "lastCheckedAt": "2026-12-17T21:49:51+08:00",
       "status": "current"
     },
     "institutional": {
       "dataDate": "2026/12/17",
-      "updatedAt": "2026-12-17T18:56:11+08:00",
-      "lastCheckedAt": "2026-12-17T18:56:11+08:00",
+      "updatedAt": "2026-12-17T21:49:51+08:00",
+      "lastCheckedAt": "2026-12-17T21:49:51+08:00",
       "status": "current"
     },
     "futures": {
       "dataDate": "2026/12/17",
-      "updatedAt": "2026-12-17T18:56:11+08:00",
-      "lastCheckedAt": "2026-12-17T18:56:11+08:00",
+      "updatedAt": "2026-12-17T21:49:51+08:00",
+      "lastCheckedAt": "2026-12-17T21:49:51+08:00",
       "status": "current"
     },
     "credit": {
-      "dataDate": "2026/12/16",
-      "updatedAt": "2026-12-16T23:21:42+08:00",
-      "lastCheckedAt": "2026-12-17T18:56:11+08:00",
-      "status": "stale"
+      "dataDate": "2026/12/17",
+      "updatedAt": "2026-12-17T21:49:51+08:00",
+      "lastCheckedAt": "2026-12-17T21:49:51+08:00",
+      "status": "current"
     }
   },
   "sourceIssues": [
-    "TPEx institutional data returned HTTP 520.",
-    "櫃買法人股數明細（不影響官方金額）沿用備援資料，待接穩定官方端點。",
-    "融資融券 2026/12/17 資料尚未發布，信用交易維持前次版本。"
+    "TPEx institutional data failed: fetch failed",
+    "TPEx closing prices讀取失敗：fetch failed",
+    "TPEx margin trading讀取失敗：fetch failed",
+    "櫃買法人股數明細（不影響官方金額）沿用備援資料，待接穩定官方端點。"
   ]
 }
