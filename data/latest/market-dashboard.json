@@ -1,6 +1,6 @@
 {
   "asOf": "2026/12/29 盤後",
-  "generatedAt": "2026-12-29T20:26:58+08:00",
+  "generatedAt": "2026-12-29T23:28:29+08:00",
   "source": "generated",
   "marketIndex": {
     "name": "發行量加權股價指數",
@@ -13,9 +13,9 @@
   "summary": {
     "institutionalNet": 743384020,
     "futuresNetOpenInterest": -5047,
-    "marginBalance": 4177.34,
-    "marginChange": -26.62,
-    "shortChange": -23939
+    "marginBalance": 4185.23,
+    "marginChange": 7.89,
+    "shortChange": 91
   },
   "institutional": [
     {
@@ -378,20 +378,28 @@
   "credit": [
     {
       "market": "大盤",
-      "marginBalance": 8543195,
-      "marginChange": 1072,
-      "shortBalance": 218324,
-      "shortChange": -22567
+      "marginBalance": 8497933,
+      "marginChange": -45259,
+      "shortBalance": 217803,
+      "shortChange": -521
     },
     {
       "market": "櫃買",
-      "marginBalance": 1927698,
-      "marginChange": 5511,
-      "shortBalance": 26637,
-      "shortChange": -1372
+      "marginBalance": 1931350,
+      "marginChange": 3587,
+      "shortBalance": 27249,
+      "shortChange": 612
     }
   ],
   "creditHistory": [
+    {
+      "date": "12/29",
+      "marginBalance": 4185.23,
+      "marginChange": 7.89,
+      "marginMaintenanceRatio": null,
+      "shortBalance": 217803,
+      "shortChange": -521
+    },
     {
       "date": "12/28",
       "marginBalance": 4177.34,
@@ -543,50 +551,37 @@
       "marginMaintenanceRatio": null,
       "shortBalance": 186613,
       "shortChange": 13656
-    },
-    {
-      "date": "11/23",
-      "marginBalance": 4338.08,
-      "marginChange": -14.2,
-      "marginMaintenanceRatio": null,
-      "shortBalance": 172957,
-      "shortChange": -26834
     }
   ],
   "updateStatus": {
-    "stage": "partial",
-    "label": "法人與期貨已更新，信用待晚間"
+    "stage": "complete",
+    "label": "當日資料已補齊"
   },
   "sectionUpdates": {
     "index": {
       "dataDate": "2026/12/29",
-      "updatedAt": "2026-12-29T20:26:58+08:00",
-      "lastCheckedAt": "2026-12-29T20:26:58+08:00",
+      "updatedAt": "2026-12-29T23:28:29+08:00",
+      "lastCheckedAt": "2026-12-29T23:28:29+08:00",
       "status": "current"
     },
     "institutional": {
       "dataDate": "2026/12/29",
-      "updatedAt": "2026-12-29T20:26:58+08:00",
-      "lastCheckedAt": "2026-12-29T20:26:58+08:00",
+      "updatedAt": "2026-12-29T23:28:29+08:00",
+      "lastCheckedAt": "2026-12-29T23:28:29+08:00",
       "status": "current"
     },
     "futures": {
       "dataDate": "2026/12/29",
-      "updatedAt": "2026-12-29T20:26:58+08:00",
-      "lastCheckedAt": "2026-12-29T20:26:58+08:00",
+      "updatedAt": "2026-12-29T23:28:29+08:00",
+      "lastCheckedAt": "2026-12-29T23:28:29+08:00",
       "status": "current"
     },
     "credit": {
-      "dataDate": "2026/12/28",
-      "updatedAt": "2026-12-28T21:00:25+08:00",
-      "lastCheckedAt": "2026-12-29T20:26:58+08:00",
-      "status": "stale"
+      "dataDate": "2026/12/29",
+      "updatedAt": "2026-12-29T23:28:29+08:00",
+      "lastCheckedAt": "2026-12-29T23:28:29+08:00",
+      "status": "current"
     }
   },
-  "sourceIssues": [
-    "TPEx institutional data returned HTTP 520.",
-    "TPEx margin trading讀取失敗：terminated",
-    "櫃買法人股數明細（不影響官方金額）沿用備援資料，待接穩定官方端點。",
-    "融資融券 2026/12/29 資料尚未發布，信用交易維持前次版本。"
-  ]
+  "sourceIssues": []
 }
