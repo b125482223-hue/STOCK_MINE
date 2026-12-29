@@ -1,6 +1,6 @@
 {
   "asOf": "2026/12/29 盤後",
-  "generatedAt": "2026-12-29T19:42:10+08:00",
+  "generatedAt": "2026-12-29T20:26:58+08:00",
   "source": "generated",
   "marketIndex": {
     "name": "發行量加權股價指數",
@@ -11,7 +11,7 @@
     "direction": "up"
   },
   "summary": {
-    "institutionalNet": 742196710,
+    "institutionalNet": 743384020,
     "futuresNetOpenInterest": -5047,
     "marginBalance": 4177.34,
     "marginChange": -26.62,
@@ -21,9 +21,9 @@
     {
       "market": "大盤",
       "foreign": 366352342,
-      "investmentTrust": -47020694,
+      "investmentTrust": -45833384,
       "dealer": 424644542,
-      "total": 743976190
+      "total": 745163500
     },
     {
       "market": "櫃買",
@@ -560,30 +560,33 @@
   "sectionUpdates": {
     "index": {
       "dataDate": "2026/12/29",
-      "updatedAt": "2026-12-29T19:42:10+08:00",
-      "lastCheckedAt": "2026-12-29T19:42:10+08:00",
+      "updatedAt": "2026-12-29T20:26:58+08:00",
+      "lastCheckedAt": "2026-12-29T20:26:58+08:00",
       "status": "current"
     },
     "institutional": {
       "dataDate": "2026/12/29",
-      "updatedAt": "2026-12-29T19:42:10+08:00",
-      "lastCheckedAt": "2026-12-29T19:42:10+08:00",
+      "updatedAt": "2026-12-29T20:26:58+08:00",
+      "lastCheckedAt": "2026-12-29T20:26:58+08:00",
       "status": "current"
     },
     "futures": {
       "dataDate": "2026/12/29",
-      "updatedAt": "2026-12-29T19:42:10+08:00",
-      "lastCheckedAt": "2026-12-29T19:42:10+08:00",
+      "updatedAt": "2026-12-29T20:26:58+08:00",
+      "lastCheckedAt": "2026-12-29T20:26:58+08:00",
       "status": "current"
     },
     "credit": {
       "dataDate": "2026/12/28",
       "updatedAt": "2026-12-28T21:00:25+08:00",
-      "lastCheckedAt": "2026-12-29T19:42:10+08:00",
+      "lastCheckedAt": "2026-12-29T20:26:58+08:00",
       "status": "stale"
     }
   },
   "sourceIssues": [
+    "TPEx institutional data returned HTTP 520.",
+    "TPEx margin trading讀取失敗：terminated",
+    "櫃買法人股數明細（不影響官方金額）沿用備援資料，待接穩定官方端點。",
     "融資融券 2026/12/29 資料尚未發布，信用交易維持前次版本。"
   ]
 }
