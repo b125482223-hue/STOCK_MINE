@@ -1,6 +1,6 @@
 {
   "asOf": "2026/12/30 盤後",
-  "generatedAt": "2026-12-30T19:16:49+08:00",
+  "generatedAt": "2026-12-30T19:50:26+08:00",
   "source": "generated",
   "marketIndex": {
     "name": "發行量加權股價指數",
@@ -11,7 +11,7 @@
     "direction": "up"
   },
   "summary": {
-    "institutionalNet": -475590487,
+    "institutionalNet": -474845997,
     "futuresNetOpenInterest": -7297,
     "marginBalance": 4185.23,
     "marginChange": 7.89,
@@ -21,16 +21,16 @@
     {
       "market": "大盤",
       "foreign": -299748127,
-      "investmentTrust": -44610694,
+      "investmentTrust": -43863704,
       "dealer": -94240386,
-      "total": -438599207
+      "total": -437852217
     },
     {
       "market": "櫃買",
       "foreign": -1321554,
-      "investmentTrust": 9360090,
+      "investmentTrust": 9357590,
       "dealer": -45029816,
-      "total": -36991280
+      "total": -36993780
     }
   ],
   "institutionalHistory": [
@@ -40,11 +40,11 @@
       "foreignDealer": 0,
       "foreignTotal": -164.41,
       "twseForeignTotal": -164.41,
-      "investmentTrust": 14.92,
+      "investmentTrust": 19.6,
       "dealerProprietary": 66.16,
       "dealerHedge": -2.11,
       "dealerTotal": 64.05,
-      "total": -85.44,
+      "total": -80.76,
       "futuresForeignNet": -104552,
       "futuresInvestmentTrustNet": 100671,
       "futuresDealerNet": -3416,
@@ -560,26 +560,26 @@
   "sectionUpdates": {
     "index": {
       "dataDate": "2026/12/30",
-      "updatedAt": "2026-12-30T19:16:49+08:00",
-      "lastCheckedAt": "2026-12-30T19:16:49+08:00",
+      "updatedAt": "2026-12-30T19:50:26+08:00",
+      "lastCheckedAt": "2026-12-30T19:50:26+08:00",
       "status": "current"
     },
     "institutional": {
       "dataDate": "2026/12/30",
-      "updatedAt": "2026-12-30T19:16:49+08:00",
-      "lastCheckedAt": "2026-12-30T19:16:49+08:00",
+      "updatedAt": "2026-12-30T19:50:26+08:00",
+      "lastCheckedAt": "2026-12-30T19:50:26+08:00",
       "status": "current"
     },
     "futures": {
       "dataDate": "2026/12/30",
-      "updatedAt": "2026-12-30T19:16:49+08:00",
-      "lastCheckedAt": "2026-12-30T19:16:49+08:00",
+      "updatedAt": "2026-12-30T19:50:26+08:00",
+      "lastCheckedAt": "2026-12-30T19:50:26+08:00",
       "status": "current"
     },
     "credit": {
       "dataDate": "2026/12/29",
       "updatedAt": "2026-12-29T23:28:29+08:00",
-      "lastCheckedAt": "2026-12-30T19:16:49+08:00",
+      "lastCheckedAt": "2026-12-30T19:50:26+08:00",
       "status": "stale"
     }
   },
