@@ -579,8 +579,8 @@
     "credit": {
       "dataDate": "2026/12/30",
       "updatedAt": "2026-12-30T22:44:27+08:00",
-      "lastCheckedAt": "2026-12-30T22:44:27+08:00",
-      "status": "current"
+      "lastCheckedAt": "2026-12-31T07:39:38+08:00",
+      "status": "stale"
     }
   },
   "sourceIssues": []
