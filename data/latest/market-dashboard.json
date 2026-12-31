@@ -1,6 +1,6 @@
 {
   "asOf": "2026/12/31 盤後",
-  "generatedAt": "2026-12-31T20:15:47+08:00",
+  "generatedAt": "2026-12-31T22:56:18+08:00",
   "source": "generated",
   "marketIndex": {
     "name": "發行量加權股價指數",
@@ -13,9 +13,9 @@
   "summary": {
     "institutionalNet": -615546096,
     "futuresNetOpenInterest": -6167,
-    "marginBalance": 4202.69,
-    "marginChange": 17.46,
-    "shortChange": -4637
+    "marginBalance": 4218.81,
+    "marginChange": 16.12,
+    "shortChange": 3045
   },
   "institutional": [
     {
@@ -378,20 +378,28 @@
   "credit": [
     {
       "market": "大盤",
-      "marginBalance": 8533190,
-      "marginChange": 35260,
-      "shortBalance": 211361,
-      "shortChange": -6442
+      "marginBalance": 8546814,
+      "marginChange": 13624,
+      "shortBalance": 211291,
+      "shortChange": -70
     },
     {
       "market": "櫃買",
-      "marginBalance": 1948785,
-      "marginChange": 17437,
-      "shortBalance": 29054,
-      "shortChange": 1805
+      "marginBalance": 1953891,
+      "marginChange": 5107,
+      "shortBalance": 32169,
+      "shortChange": 3115
     }
   ],
   "creditHistory": [
+    {
+      "date": "12/31",
+      "marginBalance": 4218.81,
+      "marginChange": 16.12,
+      "marginMaintenanceRatio": null,
+      "shortBalance": 211291,
+      "shortChange": -70
+    },
     {
       "date": "12/30",
       "marginBalance": 4202.69,
@@ -543,47 +551,37 @@
       "marginMaintenanceRatio": null,
       "shortBalance": 173621,
       "shortChange": 4256
-    },
-    {
-      "date": "11/25",
-      "marginBalance": 4341.38,
-      "marginChange": -193.67,
-      "marginMaintenanceRatio": null,
-      "shortBalance": 169365,
-      "shortChange": -17248
     }
   ],
   "updateStatus": {
-    "stage": "partial",
-    "label": "法人與期貨已更新，信用待晚間"
+    "stage": "complete",
+    "label": "當日資料已補齊"
   },
   "sectionUpdates": {
     "index": {
       "dataDate": "2026/12/31",
-      "updatedAt": "2026-12-31T20:15:47+08:00",
-      "lastCheckedAt": "2026-12-31T20:15:47+08:00",
+      "updatedAt": "2026-12-31T22:56:18+08:00",
+      "lastCheckedAt": "2026-12-31T22:56:18+08:00",
       "status": "current"
     },
     "institutional": {
       "dataDate": "2026/12/31",
-      "updatedAt": "2026-12-31T20:15:47+08:00",
-      "lastCheckedAt": "2026-12-31T20:15:47+08:00",
+      "updatedAt": "2026-12-31T22:56:18+08:00",
+      "lastCheckedAt": "2026-12-31T22:56:18+08:00",
       "status": "current"
     },
     "futures": {
       "dataDate": "2026/12/31",
-      "updatedAt": "2026-12-31T20:15:47+08:00",
-      "lastCheckedAt": "2026-12-31T20:15:47+08:00",
+      "updatedAt": "2026-12-31T22:56:18+08:00",
+      "lastCheckedAt": "2026-12-31T22:56:18+08:00",
       "status": "current"
     },
     "credit": {
-      "dataDate": "2026/12/30",
-      "updatedAt": "2026-12-30T22:44:27+08:00",
-      "lastCheckedAt": "2026-12-31T20:15:47+08:00",
-      "status": "stale"
+      "dataDate": "2026/12/31",
+      "updatedAt": "2026-12-31T22:56:18+08:00",
+      "lastCheckedAt": "2026-12-31T22:56:18+08:00",
+      "status": "current"
     }
   },
-  "sourceIssues": [
-    "融資融券 2026/12/31 資料尚未發布，信用交易維持前次版本。"
-  ]
+  "sourceIssues": []
 }
