@@ -1,6 +1,6 @@
 {
-  "asOf": "2026/12/31 盤後",
-  "generatedAt": "2026-12-31T22:56:18+08:00",
+  "asOf": "2027/01/01 盤後",
+  "generatedAt": "2027-01-01T19:52:44+08:00",
   "source": "generated",
   "marketIndex": {
     "name": "發行量加權股價指數",
@@ -12,7 +12,7 @@
   },
   "summary": {
     "institutionalNet": -615546096,
-    "futuresNetOpenInterest": -6167,
+    "futuresNetOpenInterest": 0,
     "marginBalance": 4218.81,
     "marginChange": 16.12,
     "shortChange": 3045
@@ -359,20 +359,17 @@
     {
       "participant": "外資",
       "long": null,
-      "short": null,
-      "net": -102910
+      "short": null
     },
     {
       "participant": "投信",
       "long": null,
-      "short": null,
-      "net": 100317
+      "short": null
     },
     {
       "participant": "自營商",
       "long": null,
-      "short": null,
-      "net": -3574
+      "short": null
     }
   ],
   "credit": [
@@ -554,34 +551,40 @@
     }
   ],
   "updateStatus": {
-    "stage": "complete",
-    "label": "當日資料已補齊"
+    "stage": "partial",
+    "label": "期貨已更新，法人待公布"
   },
   "sectionUpdates": {
     "index": {
       "dataDate": "2026/12/31",
       "updatedAt": "2026-12-31T22:56:18+08:00",
-      "lastCheckedAt": "2026-12-31T22:56:18+08:00",
-      "status": "current"
+      "lastCheckedAt": "2027-01-01T19:52:44+08:00",
+      "status": "stale"
     },
     "institutional": {
       "dataDate": "2026/12/31",
       "updatedAt": "2026-12-31T22:56:18+08:00",
-      "lastCheckedAt": "2026-12-31T22:56:18+08:00",
-      "status": "current"
+      "lastCheckedAt": "2027-01-01T19:52:44+08:00",
+      "status": "stale"
     },
     "futures": {
-      "dataDate": "2026/12/31",
-      "updatedAt": "2026-12-31T22:56:18+08:00",
-      "lastCheckedAt": "2026-12-31T22:56:18+08:00",
+      "dataDate": "2027/01/01",
+      "updatedAt": "2027-01-01T19:52:44+08:00",
+      "lastCheckedAt": "2027-01-01T19:52:44+08:00",
       "status": "current"
     },
     "credit": {
       "dataDate": "2026/12/31",
       "updatedAt": "2026-12-31T22:56:18+08:00",
-      "lastCheckedAt": "2027-01-01T04:47:32+08:00",
-      "status": "current"
+      "lastCheckedAt": "2027-01-01T19:52:44+08:00",
+      "status": "stale"
     }
   },
-  "sourceIssues": []
+  "sourceIssues": [
+    "期交所台股期貨未平倉讀取失敗：HTTP 403",
+    "TPEx institutional data returned HTTP 522.",
+    "加權指數 2027/01/01 資料尚未發布，指數資料維持前次版本。",
+    "三大法人 2027/01/01 資料尚未完整發布，法人資料維持前次版本。",
+    "融資融券 2027/01/01 資料尚未發布，信用交易維持前次版本。"
+  ]
 }
